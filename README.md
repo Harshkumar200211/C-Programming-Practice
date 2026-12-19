@@ -2,100 +2,114 @@
 
 # 🔷 C Programming – 200 Easy Programs
 
-### A student-friendly programming practice library
+**Simple setup and run guide for students**
 
-![Programs](https://img.shields.io/badge/Programs-200-brightgreen?style=for-the-badge) ![Topics](https://img.shields.io/badge/Topics-16-blue?style=for-the-badge) ![Level](https://img.shields.io/badge/Level-Beginner-orange?style=for-the-badge) ![Index](https://img.shields.io/badge/Index-001--200-purple?style=for-the-badge)
-
-**LEARN · PRACTISE · IMPROVE**
+![Programs](https://img.shields.io/badge/Programs-200-brightgreen?style=for-the-badge) ![Topics](https://img.shields.io/badge/Topics-16-blue?style=for-the-badge)
 
 </div>
 
----
+## 👋 Welcome!
 
-## 🧭 Quick Navigation
+This repository contains 200 beginner-friendly C programs. Follow these steps to download, set up, and run your first program.
 
-| 📚 Topic Index | 🔎 Find Programs | ▶️ Run Code | 🗂️ Resources |
-|---|---|---|---|
-| [16 Topics](#-complete-program-index) | [How to find](#-how-to-find-a-program) | [Run first program](#-run-your-first-program) | [Guides & reports](#-helpful-resources) |
+## 1. Download the Programs
 
-## 📊 At a Glance
+1. Click the green **Code** button on this GitHub page.
+2. Select **Download ZIP**.
+3. Extract the downloaded ZIP file.
+4. Open the extracted project folder.
 
-| **200 Programs** | **16 Topic Folders** | **001–200 Index** |
-|:---:|:---:|:---:|
-| Practice exercises | Topic-wise learning | Quick lookup |
+## 2. Install the Required Software
 
-## 📚 Complete Program Index
+Install [Visual Studio Code](https://code.visualstudio.com/).
 
-| # | Folder | Topics covered | Program numbers |
-|:--:|---|---|:--:|
-| 01 | `01_Basic_Syntax` | Hello World, printing, input and output | **001–010** |
-| 02 | `02_Variables_DataTypes` | Variables, data types and type conversion | **011–020** |
-| 03 | `03_Operators` | Arithmetic, relational, logical and bitwise operators | **021–030** |
-| 04 | `04_Conditional_Statements` | if-else, switch and decision making | **031–045** |
-| 05 | `05_Loops` | for, while, do-while and loop problems | **046–065** |
-| 06 | `06_Number_Based_Programs` | Prime, Armstrong, palindrome and number logic | **066–080** |
-| 07 | `07_Pattern_Printing` | Star, number and alphabet patterns | **081–095** |
-| 08 | `08_Arrays` | Array operations, searching, sorting and matrices | **096–110** |
-| 09 | `09_Strings` | String input, length, reverse and comparison | **111–125** |
-| 10 | `10_Functions` | User-defined functions and parameters | **126–140** |
-| 11 | `11_Recursion` | Factorial, Fibonacci and recursive problems | **141–150** |
-| 12 | `12_Pointers` | Pointers, pointer arithmetic and pointer functions | **151–165** |
-| 13 | `13_Structure_Union` | Structures, unions and student records | **166–175** |
-| 14 | `14_File_Handling` | Create, read, write and append files | **176–183** |
-| 15 | `15_Dynamic_Memory` | malloc, calloc, realloc and dynamic arrays | **184–190** |
-| 16 | `16_Data_Structures_Advanced` | Stack, queue, linked list and sorting | **191–200** |
+Install **GCC (MinGW-w64)** using [MSYS2](https://www.msys2.org/). Complete the compiler installation and add its `bin` folder to Windows PATH. Reopen the terminal after changing PATH.
 
-## 🔎 How to Find a Program
+Check GCC in PowerShell:
 
-1. Choose the topic from the index table.
-2. Open the matching folder in the repository.
-3. Find the source file by its number or name.
-4. Open it in VS Code or your preferred editor.
-
-**Example — Even or Odd:** `04_Conditional_Statements/032_Even_Odd.c`
-
-## ▶️ Run Your First Program
-
-Install GCC. Open a terminal in the source file's folder.
-
-**Command:**
-```bash
-gcc 032_Even_Odd.c -o EvenOdd
+```powershell
+gcc --version
 ```
-Run on Windows PowerShell: ` .\\EvenOdd.exe `\n\nUse the included `Compile-All.ps1` script to compile all programs on Windows.
 
-> Need setup help? Read [RUNNING_GUIDE.md](RUNNING_GUIDE.md).
+If a version number appears, GCC is ready.
 
-## 🗂️ Helpful Resources
+## 3. Open the Project in VS Code
 
-| Resource | Purpose |
+1. Open VS Code.
+2. Select **File → Open Folder**.
+3. Choose the extracted C project folder.
+4. In Explorer, open a topic folder.
+5. Open a `.c` file.
+
+## 4. Compile and Run Your First Program
+
+Open **Terminal → New Terminal** in VS Code.
+
+Move to the example folder:
+
+```powershell
+cd 04_Conditional_Statements
+```
+
+Compile the Even/Odd program:
+
+```powershell
+gcc 032_Even_Odd.c -o EvenOdd.exe
+```
+
+Run it:
+
+```powershell
+.\EvenOdd.exe
+```
+
+Enter the requested number in the terminal and press Enter.
+
+## 5. Complete Topic Index
+
+| No. | Folder | Topic | Program numbers |
+|:--:|---|---|:--:|
+| 01 | 01_Basic_Syntax | Basic input and output | 001–010 |
+| 02 | 02_Variables_DataTypes | Variables and data types | 011–020 |
+| 03 | 03_Operators | Operators | 021–030 |
+| 04 | 04_Conditional_Statements | if-else and switch | 031–045 |
+| 05 | 05_Loops | Loops | 046–065 |
+| 06 | 06_Number_Based_Programs | Number logic | 066–080 |
+| 07 | 07_Pattern_Printing | Patterns | 081–095 |
+| 08 | 08_Arrays | Arrays | 096–110 |
+| 09 | 09_Strings | Strings | 111–125 |
+| 10 | 10_Functions | Functions | 126–140 |
+| 11 | 11_Recursion | Recursion | 141–150 |
+| 12 | 12_Pointers | Pointers | 151–165 |
+| 13 | 13_Structure_Union | Structures and unions | 166–175 |
+| 14 | 14_File_Handling | File handling | 176–183 |
+| 15 | 15_Dynamic_Memory | Dynamic memory | 184–190 |
+| 16 | 16_Data_Structures_Advanced | Stack, queue, linked list | 191–200 |
+
+**Example:** Even/Odd program: `04_Conditional_Statements/032_Even_Odd.c`
+
+For all program names, open [PROGRAM_INDEX.md](PROGRAM_INDEX.md).
+
+## 6. Common Problems
+
+| Problem | Solution |
 |---|---|
-| [📑 PROGRAM_INDEX.md](PROGRAM_INDEX.md) | Full program-number and filename index |
-| [🛠️ RUNNING_GUIDE.md](RUNNING_GUIDE.md) | Setup and execution instructions |
-| [🧪 PHASE_1_AUDIT_REPORT.md](PHASE_1_AUDIT_REPORT.md) | Audit and verification summary |
-| [Compile-All.ps1](Compile-All.ps1) | Compile all programs on Windows |
+| `gcc` is not recognised | Install GCC, set Windows PATH, and reopen the terminal. |
+| File not found | Check that you are inside the correct topic folder. |
+| Program asks for input | Type the value in the terminal and press Enter. |
+| Window closes quickly | Run from the VS Code terminal instead of double-clicking the EXE. |
+| Compilation error | Read the first error and check the filename and command. |
 
-## 💡 Tips for Students
+## 7. Helpful Resources
 
-- 🟢 Start with topic 01 and follow the folder order.
-- 🟡 Run one program at a time.
-- 🔵 Change input values and observe the output.
-- 🟣 Understand the logic before memorising code.
-- 🟠 Practise writing each program yourself.
+- [PROGRAM_INDEX.md](PROGRAM_INDEX.md) — full list of program names and numbers.
+- [RUNNING_GUIDE.md](RUNNING_GUIDE.md) — additional instructions.
+- [PHASE_1_AUDIT_REPORT.md](PHASE_1_AUDIT_REPORT.md) — audit and verification notes.
 
-## ⚠️ Important Notes
-
-Every numbered C file is a separate program with its own main() function. Compile and run one file at a time.
-
-- Compile or run one numbered source file at a time.
-- Use the topic table and program index together for quick reference.
-
----
+**Important:** Every numbered `.c` file is a separate program with its own `main()`. Compile and run one source file at a time.
 
 <div align="center">
 
-### ⭐ Keep Practising. Keep Improving. Happy Coding!
-
-<sub>Organised for easy navigation · Numbered for quick reference</sub>
+### Happy Coding! 💻
 
 </div>
