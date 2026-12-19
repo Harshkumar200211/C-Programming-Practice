@@ -15,3 +15,7 @@ notes.txt
 .build/
 build/
 __pycache__/
+
+# Generated build output
+Build/
+
