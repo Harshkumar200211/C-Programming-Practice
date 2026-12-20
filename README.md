@@ -4,7 +4,7 @@
 
 **Simple setup and run guide for students**
 
-![Programs](https://img.shields.io/badge/Programs-200-brightgreen?style=for-the-badge) ![Topics](https://img.shields.io/badge/Topics-16-blue?style=for-the-badge)
+![Programs](https://img.shields.io/badge/Programs-200-brightgreen?style=for-the-badge) ![Topics](https://img.shields.io/badge/Topics-16-blue?style=for-the-badge)\n\n[![Build](https://github.com/Harshkumar200211/C-Programming-Practice/actions/workflows/c-programming-checks.yml/badge.svg)](https://github.com/Harshkumar200211/C-Programming-Practice/actions/workflows/c-programming-checks.yml)
 
 </div>
 
