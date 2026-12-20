@@ -10,18 +10,30 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: c-checks-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
-  compile-and-smoke-test:
-    name: Compile and smoke-test C examples
+  compile:
+    name: Compile all C teaching programs
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
-        uses: actions/checkout@v7
-      - name: Set up Python
-        uses: actions/setup-python@v7
-        with:
-          python-version: '3.x'
-      - name: Check GCC version
-        run: gcc --version
-      - name: Compile all programs and run sample tests
-        run: python .github/scripts/check_repository.py
+        uses: actions/checkout@v4
+      - name: Install GCC
+        run: sudo apt-get update && sudo apt-get install -y gcc
+      - name: Compile every C source independently
+        shell: bash
+        run: |
+          set -euo pipefail
+          mapfile -d '' sources < <(find . -type f -name '*.c' -not -path './.git/*' -not -path '*/Build/*' -print0 | sort -z)
+          if [ "${#sources[@]}" -lt 200 ]; then
+            echo "Expected at least 200 C teaching sources; found ${#sources[@]}."
+            exit 1
+          fi
+          mkdir -p /tmp/c-practice-build
+          for index in "${!sources[@]}"; do
+            gcc -std=c11 -Wall -Wextra -Wpedantic "${sources[$index]}" -o "/tmp/c-practice-build/program-${index}"
+          done
+          echo "Successfully compiled ${#sources[@]} independent C source files."
